@@ -136,13 +136,13 @@ pair<string, string> tentukanPredikat(double nilai) {
 // Penanggung Jawab: Gathan Abieza (Inisialisasi Data Awal)
 void isiDataAwal() {
     daftarSiswa = {
-        {1, "Adista Novalya", "X-RKS", 77.0},
-        {2, "Barca Dhani", "X-RKS", 63.0},
-        {3, "Centiro Euro", "X-RKS", 68.0},
-        {4, "Faizah Zahra", "X-RKS", 71.0},
-        {5, "Luan Aurelia", "X-RKS", 62.0},
-        {6, "Fatih Hakim", "X-RKS", 69.0},
-        {7, "Haikal Nasywan", "X-RKS", 80.0}
+        {1, "Raihan Ade Sulaiman", "RKS-1A", 77.0},
+        {2, "Gathan Abieza", "RKS-1A", 63.0},
+        {3, "Nicola Al Ghifarri Sumbogo", "RKS-1A", 68.0},
+        {4, "Ilyas Khalifaturrahman ", "RKS-1A", 71.0},
+        {5, "Rifki Fadlurahman", "RKS-1A", 62.0},
+        {6, "Ghufron Abdullah Afifi", "RKS-1A", 69.0},
+        {7, "Faidza Ramadhani Nurul H", "RKS-1A", 80.0}
     };
 }
 
